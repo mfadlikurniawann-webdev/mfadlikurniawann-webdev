@@ -1,5 +1,5 @@
 # M. Fadli Kurniawan, S.Kom., C.DM.
-- Full-Stack Developer & Creative — 
+- Full-Stack Developer & Creative 
 
 - Founder @ Jadi Kreatif Indonesia
 - Graphic Designer @PT Global Express Indonesia
